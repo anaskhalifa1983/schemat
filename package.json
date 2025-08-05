@@ -1,0 +1,35 @@
+{
+  "name": "anas-transformationsschema",
+  "version": "1.0.0",
+  "description": "ADHD-optimerad utvecklingsresa och veckoschema",
+  "main": "index.html",
+  "scripts": {
+    "build": "node build.js",
+    "dev": "python3 -m http.server 8000",
+    "serve": "python3 -m http.server 8000",
+    "start": "python3 -m http.server 8000"
+  },
+  "keywords": [
+    "productivity",
+    "schedule",
+    "adhd",
+    "pwa",
+    "transformation",
+    "personal-development"
+  ],
+  "author": "Anas",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/anas/transformationsschema.git"
+  },
+  "bugs": {
+    "url": "https://github.com/anas/transformationsschema/issues"
+  },
+  "homepage": "https://anas.github.io/transformationsschema",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "devDependencies": {},
+  "dependencies": {}
+}
